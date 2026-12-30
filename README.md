@@ -2,7 +2,7 @@
 
 Third-year Computer Science student at ACE Engineering College, Hyderabad. I build web apps, mostly for hackathons, and put them online so you can use them. All three below open without a login.
 
-**Now:** entering [Clone Hackathon](https://hax.baby/clone) (haX.baby) solo. My Round 1 plan is to rebuild Airtable's grid, board and form in 72 hours.
+**Now:** entering [Clone Hackathon](https://hax.baby/clone) (haX.baby) solo. My Round 1 plan is a table app with a grid, a board and a form over one set of records, built in 72 hours.
 
 ---
 
